@@ -11,9 +11,8 @@
   <!-- Google Search Console Verification -->
   <meta name="google-site-verification" content="gE4CjVggXrljc9aJkON1DFEx0OWDqebexrSpQUfLyRE" />
 
-  <!-- Favicon & App Icons (Uses Nirvan_fevicon.png + optional favicon.png) -->
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
-  <link rel="icon" type="image/jpeg" href="/Nirvan_fevicon.png" />
+  <!-- Favicon & App Icons -->
+  <link rel="icon" type="image/png" href="/Nirvan_fevicon.png" />
   <link rel="apple-touch-icon" href="/Nirvan_fevicon.png" />
   <meta name="theme-color" content="#020b1c" />
 
@@ -72,6 +71,7 @@
       "Autonomous Robotics and Maze Solving",
       "PID Control Systems",
       "RCJ Rescue Line Robotics",
+      "Dual-Environment Surface Cleaning Robotics",
       "Computer Intelligence and Cybernetics",
       "Mathematics and Logical Reasoning",
       "Hardware DIY and Smart Home Automation Development"
@@ -81,6 +81,7 @@
       "https://github.com/nirvansshah",
       "https://www.wikidata.org/wiki/Q142350620",
       "https://orcid.org/0009-0002-1179-6086",
+      "https://zenodo.org/records/24838933",
       "https://www.sanisasolutions.com/blog/why_capable_students_struggle_and_how_systems_help/"
     ],
     "award": [
@@ -101,7 +102,6 @@
 
   <style>
     :root {
-      /* Matched directly to Nirvan_Logo.png & Nirvan_fevicon.png palette */
       --bg: #020b1c;
       --bg-elevated: #071630;
       --card: #0a1d3d;
@@ -164,7 +164,7 @@
     }
     .nav-links a:hover { color: var(--cyan); }
 
-    /* Hero Section with Seamless Brand Logo */
+    /* Hero Section */
     header.hero {
       display: grid;
       grid-template-columns: 210px 1fr;
@@ -201,278 +201,3 @@
       letter-spacing: 0.05em;
       text-transform: uppercase;
       padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-      margin-bottom: 0.65rem;
-    }
-    h1 {
-      font-size: 2.05rem;
-      line-height: 1.2;
-      margin-bottom: 0.35rem;
-      letter-spacing: -0.01em;
-    }
-    h1 span {
-      font-weight: 400;
-      color: var(--muted);
-      font-size: 1.15rem;
-    }
-    .subtitle {
-      color: var(--cyan);
-      font-weight: 600;
-      font-size: 1.05rem;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.93rem;
-      margin-top: 0.35rem;
-    }
-    .links {
-      margin-top: 1.15rem;
-      display: flex;
-      gap: 0.65rem;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.85rem;
-      border-radius: 7px;
-      text-decoration: none;
-      font-size: 0.86rem;
-      font-weight: 500;
-      transition: all 0.2s ease;
-    }
-    .btn-primary {
-      background: var(--cyan-soft);
-      color: var(--cyan);
-      border-color: rgba(0, 210, 255, 0.45);
-    }
-    .btn:hover {
-      border-color: var(--cyan);
-      color: var(--cyan);
-      transform: translateY(-1px);
-    }
-
-    /* Sections */
-    section { margin-bottom: 2.5rem; }
-    h2 {
-      font-size: 1.35rem;
-      margin-bottom: 1.1rem;
-      color: var(--text);
-      border-left: 3px solid var(--cyan);
-      padding-left: 0.75rem;
-    }
-    .about-box {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem 1.4rem;
-      color: #e2e8f0;
-    }
-
-    /* Repository Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem;
-      transition: border-color 0.2s, background-color 0.2s;
-    }
-    .card:hover {
-      border-color: var(--cyan);
-      background: var(--card-hover);
-    }
-    .card-tag {
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--cyan);
-      margin-bottom: 0.35rem;
-      font-weight: 600;
-    }
-    .card h3 { font-size: 1.08rem; margin-bottom: 0.45rem; }
-    .card a { color: var(--text); text-decoration: none; }
-    .card a:hover { color: var(--cyan); text-decoration: underline; }
-    .card p { color: var(--muted); font-size: 0.92rem; }
-
-    /* Achievements & Education Lists */
-    ul.achievements { list-style: none; }
-    ul.achievements li {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 0.95rem 1.15rem;
-      margin-bottom: 0.75rem;
-      font-size: 0.95rem;
-    }
-    ul.achievements a {
-      color: var(--cyan);
-      text-decoration: none;
-    }
-    ul.achievements a:hover { text-decoration: underline; }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      padding-top: 1.75rem;
-      border-top: 1px solid var(--border);
-    }
-    footer a { color: var(--cyan); text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
-
-    @media (max-width: 680px) {
-      header.hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding: 1.5rem;
-      }
-      .links { justify-content: center; }
-      .topbar { flex-direction: column; gap: 0.75rem; }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <nav class="topbar" aria-label="Primary Navigation">
-      <a class="brand-mark" href="https://nirvansshah.github.io/">
-        <img src="/Nirvan_fevicon.png" alt="NS Robotics Emblem" />
-        <span>NIRVAN SAGAR SHAH</span>
-      </a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#education">Education</a>
-      </div>
-    </nav>
-
-    <header class="hero">
-      <div class="logo-frame">
-        <img src="/Nirvan_Logo.png" alt="Nirvan Shah Robotics &amp; Maze-Circuit Logo" />
-      </div>
-      <div>
-        <div class="badge">Autonomous Robotics &amp; STEM</div>
-        <h1>Nirvan Sagar Shah <span>(Nirvan Shah)</span></h1>
-        <div class="subtitle">Student Innovator &amp; Competitive Robotics Developer</div>
-        <div class="meta">Pimpri-Chinchwad, Pune &amp; Mumbai, Maharashtra, India</div>
-        <div class="links">
-          <a class="btn btn-primary" href="https://github.com/nirvansshah" rel="me">GitHub (@nirvansshah)</a>
-          <a class="btn" href="https://orcid.org/0009-0002-1179-6086" rel="me">ORCID</a>
-          <a class="btn" href="https://www.wikidata.org/wiki/Q142350620" rel="me">Wikidata</a>
-          <a class="btn" href="https://www.sanisasolutions.com/blog/why_capable_students_struggle_and_how_systems_help/">Featured Article</a>
-        </div>
-      </div>
-    </header>
-
-    <section id="about">
-      <h2>About</h2>
-      <div class="about-box">
-        <p>
-          I am <strong>Nirvan Sagar Shah</strong> (also listed in competition records as <strong>Nirvan Shah</strong> or <strong>Nirvaan Sagar Shah</strong>), a student innovator and competitive robotics builder from Pune, India. My work centers on autonomous robot navigation, PID line-following systems, micromouse maze-solving algorithms, computer intelligence, and mathematical problem-solving.
-        </p>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Open-Source Robotics &amp; Software Repositories</h2>
-      <div class="grid">
-        <div class="card">
-          <div class="card-tag">RCJ Rescue Line</div>
-          <h3><a href="https://github.com/nirvansshah/PID-Line-Follower">PID-Line-Follower</a></h3>
-          <p>Autonomous rescue robotics codebase featuring multi-sensor IR array calibration, proportional-integral-derivative (PID) control, and obstacle recovery.</p>
-        </div>
-        <div class="card">
-          <div class="card-tag">Autonomous Navigation</div>
-          <h3><a href="https://github.com/nirvansshah/maze-solver">maze-solver</a></h3>
-          <p>Competitive Maze Solver navigation logic engineered for wall-following, junction mapping, and high-speed path optimization at Robotex India.</p>
-        </div>
-        <div class="card">
-          <div class="card-tag">Data &amp; Logic</div>
-          <h3><a href="https://github.com/nirvansshah/CIE-budget">CIE-budget</a></h3>
-          <p>Structured budgeting and expense computation tool built for practical data analysis and Computer Intelligence tracks.</p>
-        </div>
-        <div class="card">
-          <div class="card-tag">Diagnostics Tool</div>
-          <h3><a href="https://github.com/nirvansshah/typing_analyzer">typing_analyzer</a></h3>
-          <p>Real-time keystroke diagnostics tool measuring typing velocity, rhythm consistency, and accuracy metrics.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="achievements">
-      <h2>Key Robotics, Olympiad &amp; Academic Achievements</h2>
-      <ul class="achievements">
-        <li>
-          <strong>International Best Learning Journal Award — RoboCup Junior Asia-Pacific 2025 (Abu Dhabi):</strong> Winner in the RCJ Rescue Line category with Team <em>RCJ BotMasters</em>.
-          (<a href="https://2025.robocupap.org/wp-content/2025/Results/3.%20RCAP2025_Award_Junior_Rescue.pdf" target="_blank" rel="noopener">Official Results PDF</a> |
-          <a href="https://mahaenews.com/2025/12/15/s-b-patil-public-school-students-win-learning-journal-award-in-abu-dhabi/" target="_blank" rel="noopener">Media Report</a> |
-          <a href="https://sbpatilschool.com/pdf/news-updates/robocup-junior-asia-pacific-2025-competition.pdf" target="_blank" rel="noopener">School Bulletin</a> |
-          <a href="https://sagarlshah.github.io/" target="_blank" rel="noopener">Mentor</a>)
-        </li>
-        <li>
-          <strong>National 3rd Place — Robotex India 2025 (Maze Solver Intermediate):</strong> Earned direct qualification to the International Robotex Competition in Estonia.
-          (<a href="https://www.instagram.com/reels/DPEfiy4DGyi/" target="_blank" rel="noopener">Competition Highlight</a> |
-          <a href="https://sagarlshah.github.io/" target="_blank" rel="noopener">Mentor</a>)
-        </li>
-        <li>
-          <strong>1st Position — Preliminary National Level Championship Vigyantaram:</strong> Hosted by IIT Bombay.
-          (<a href="https://sbpatilschool.com/sbpatilprimary/competitions-2023-24.php" target="_blank" rel="noopener">School Record</a>)
-        </li>
-        <li>
-          <strong>Double Gold Medalist — Pune District Computer Intelligence Exam (CIE):</strong> Gold Medalist in both Theory and Practical examinations.
-          (<a href="https://sbpatilschool.com/sbpatilprimary/competitions-2025-26.php" target="_blank" rel="noopener">Official School Results</a>)
-        </li>
-        <li>
-          <strong>Top 10% Nationally — National Mathematics Talent Contests (NMTC):</strong> Conducted by the Association of Mathematics Teachers of India.
-          (<a href="https://www.scribd.com/document/919204512/Merit-List-24-25" target="_blank" rel="noopener">NMTC Merit List</a>)
-        </li>
-        <li>
-          <strong>Dr. Homi Bhabha Bal Vaigyanik Competition (DHBBC):</strong> Awarded the Level 2 Certificate of Merit.
-          (<a href="https://sbpatilschool.com/sbpatilprimary/competitions-2024-25.php" target="_blank" rel="noopener">School Record</a>)
-        </li>
-        <li>
-          <strong>Innoventure Ideation &amp; Innovation Initiative (E-Cell IIT Hyderabad):</strong> Ranked 84th Nationally and 19th at the State Level.
-        </li>
-        <li>
-          <strong>Sustained Science, Cyber &amp; Math Olympiad Rankings (SOF):</strong>
-          Top-100 Zonal Ranks in SOF ICSO across six academic years (Zonal Rank 5 in Class 6, Rank 24 in Class 4, Rank 33 in Class 5, Rank 64 in Class 1, Rank 77 &amp; Zonal Bronze in Class 7, Rank 83 in Class 2); three consecutive double-digit Zonal Ranks in SOF NSO Science (Rank 47 in Class 6, Rank 59 in Class 5, Rank 66 in Class 7); Dual Zonal Distinctions in SOF ICSO and SOF IMO (Rank 24 in Class 4).
-        </li>
-        <li>
-          <strong>District Semi-Finalist — Under-14 ZP Level Table Tennis:</strong> Represented school at the ZP District Tournament.
-        </li>
-      </ul>
-    </section>
-
-    <section id="papers published">
-      <h2>Papers Published</h2>
-      <ul class="papers">
-        <li><strong><a href="https://nirvansshah.github.io/papers/Dual-Environment Countertop and Gas-Stovetop Cleaning Robot.html" target="_blank" rel="noopener">Dual-Environment Countertop and Gas-Stovetop Cleaning Robot</a></strong></li>        
-      </ul>
-    </section>
-
-    <section id="education">
-      <h2>Education &amp; Academic Institutions</h2>
-      <ul class="achievements">
-        <li><strong><a href="https://www.sbpatilschool.org/" target="_blank" rel="noopener">S. B. Patil Public School</a></strong> — Pimpri-Chinchwad, Pune</li>
-        <li><strong><a href="https://www.gundechaedu.org/" target="_blank" rel="noopener">Gundecha Education Academy</a></strong> — Mumbai</li>
-        <li><strong><a href="https://www.allen.ac.in/pune/" target="_blank" rel="noopener">ALLEN Career Institute</a></strong> — Pune</li>
-      </ul>
-    </section>
-
-    <footer>
-      &copy; 2026 Nirvan Sagar Shah (Nirvan Shah) &bull;
-      <a href="https://github.com/nirvansshah" rel="me">GitHub</a> &bull;
-      <a href="https://orcid.org/0009-0002-1179-6086" rel="me">ORCID</a> &bull;
-      <a href="https://www.wikidata.org/wiki/Q142350620" rel="me">Wikidata</a>
-    </footer>
-  </div>
-</body>
-</html>
