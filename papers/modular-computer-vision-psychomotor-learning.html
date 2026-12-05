@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning | Nirvan Sagar Shah &amp; Sagar Lalchand Shah</title>
+  <meta name="description" content="Defensive publication and open-access technical disclosure defining a modular, hardware-tiered computer-vision architecture for real-time psychomotor learning and pose correction (DOI: 10.5281/zenodo.24865202)." />
+  <link rel="canonical" href="https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.html" />
+  <link rel="icon" type="image/png" href="/Nirvan_fevicon.png" />
+
+  <!-- Google Scholar (Highwire Press) Meta Tags -->
+  <meta name="citation_title" content="A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning: Compute-Offloaded Smart Mirror Tiers, Content-Agnostic Pose Extraction, and Dual-Scale Skeletal Feedback" />
+  <meta name="citation_author" content="Nirvan Sagar Shah" />
+  <meta name="citation_author_institution" content="Independent Robotics Research, Pune, India" />
+  <meta name="citation_author" content="Sagar Lalchand Shah" />
+  <meta name="citation_author_institution" content="Independent Robotics Research, Pune, India" />
+  <meta name="citation_publication_date" content="2026/12/05" />
+  <meta name="citation_technical_report_institution" content="Zenodo" />
+  <meta name="citation_doi" content="10.5281/zenodo.24865202" />
+  <meta name="citation_abstract_html_url" content="https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.html" />
+  <meta name="citation_pdf_url" content="https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.pdf" />
+  <meta name="citation_language" content="en" />
+
+  <!-- Schema.org ScholarlyArticle JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning: Compute-Offloaded Smart Mirror Tiers, Content-Agnostic Pose Extraction, and Dual-Scale Skeletal Feedback",
+    "datePublished": "2026-12-05",
+    "identifier": "https://doi.org/10.5281/zenodo.24865202",
+    "sameAs": "https://zenodo.org/records/24865202",
+    "url": "https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.html",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "https://nirvansshah.github.io/papers/modular-computer-vision-psychomotor-learning.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://nirvansshah.github.io/#person",
+        "name": "Nirvan Sagar Shah",
+        "sameAs": "https://orcid.org/0009-0002-1179-6086"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.sanisasolutions.com/team/sagar/#person",
+        "name": "Sagar Lalchand Shah",
+        "sameAs": "https://orcid.org/0009-0009-6575-9329"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: #020b1c;
+      background-image: radial-gradient(circle at 50% 0%, #091d42 0%, #020b1c 58%);
+      color: #f8fafc;
+      line-height: 1.7;
+      padding: 2.5rem 1.25rem;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .back-link { margin-bottom: 1.25rem; font-size: 0.92rem; }
+    .card {
+      background: #071630;
+      border: 1px solid #163059;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 210, 255, 0.14);
+      color: #00d2ff;
+      border: 1px solid rgba(0, 210, 255, 0.35);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+    h1 { font-size: 1.75rem; line-height: 1.28; margin-bottom: 0.75rem; }
+    .authors { color: #00d2ff; font-weight: 600; margin-bottom: 0.35rem; font-size: 1.02rem; }
+    .meta { color: #94a8c7; font-size: 0.92rem; margin-bottom: 1.5rem; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 1.5rem 0 0.6rem;
+      border-left: 3px solid #00d2ff;
+      padding-left: 0.65rem;
+    }
+    p { color: #e2e8f0; font-size: 0.97rem; }
+    .citation-box {
+      background: #0a1d3d;
+      border: 1px solid #163059;
+      border-radius: 8px;
+      padding: 0.95rem 1.1rem;
+      font-size: 0.9rem;
+      color: #94a8c7;
+    }
+    .actions { display: flex; gap: 0.85rem; flex-wrap: wrap; margin-top: 1.85rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1rem;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid #00d2ff;
+      color: #00d2ff;
+      background: rgba(0, 210, 255, 0.12);
+    }
+    .btn:hover { background: rgba(0, 210, 255, 0.22); }
+    .btn-secondary { border-color: #163059; color: #f8fafc; background: #0a1d3d; }
+    .btn-secondary:hover { border-color: #00d2ff; color: #00d2ff; }
+    a { color: #00d2ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="back-link">
+      <a href="https://nirvansshah.github.io/">&larr; Back to Nirvan Sagar Shah Portfolio</a>
+    </div>
+
+    <article class="card">
+      <div class="badge">Defensive Publication &bull; Open Prior Art</div>
+      <h1>A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning: Compute-Offloaded Smart Mirror Tiers, Content-Agnostic Pose Extraction, and Dual-Scale Skeletal Feedback</h1>
+      <div class="authors">
+        <a href="https://nirvansshah.github.io/">Nirvan Sagar Shah</a>,
+        <a href="https://sagarlshah.github.io/" target="_blank" rel="noopener">Sagar Lalchand Shah</a>
+      </div>
+      <div class="meta">
+        Affiliation: Independent Robotics Research, Pune, India &bull;
+        Published: December 2026 &bull;
+        DOI: <a href="https://doi.org/10.5281/zenodo.24865202" target="_blank" rel="noopener">10.5281/zenodo.24865202</a> &bull;
+        License: CC BY 4.0
+      </div>
+
+      <h2>Abstract</h2>
+      <p>
+        Psychomotor skill acquisition—including dance, yoga, physical rehabilitation, and athletic form training—depends on immediate, spatially accurate visual feedback. Existing digital solutions polarize into two flawed extremes: passive instructional videos that offer zero corrective feedback, and monolithic, proprietary smart-mirror appliances that require specialized depth hardware and closed content subscriptions. This technical disclosure defines a modular, hardware-tiered computer-vision architecture that decouples optical capture, pose inference, display rendering, and instructional content. In its entry tier, a minimal wireless camera-and-microphone node offloads pose estimation and user-interface rendering to an existing consumer mobile or computing device; in its integrated tier, the same software pipeline drives a standalone two-way reflective smart mirror. A content-agnostic ingestion pipeline converts any arbitrary instructional video into a standardized 36-point anatomical trajectory file. During live practice, the system delivers mirrored video with a synchronized preparation countdown, anchor-based spatial and anthropometric scale alignment, a dual-scale skeletal overlay pairing a full-scale (100%) reference guide with a 15% scale corner live silhouette, and visibility-aware, temporally smoothed kinematic scoring.
+      </p>
+
+      <h2>Recommended Citation</h2>
+      <div class="citation-box">
+        Shah, N. S., &amp; Shah, S. L. (2026). <em>A Modular Computer-Vision Architecture for Real-Time Psychomotor Learning: Compute-Offloaded Smart Mirror Tiers, Content-Agnostic Pose Extraction, and Dual-Scale Skeletal Feedback</em> (Defensive Publication / Technical Disclosure). Independent Robotics Research, Pune, India. Zenodo. https://doi.org/10.5281/zenodo.24865202
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="/papers/modular-computer-vision-psychomotor-learning.pdf" target="_blank" rel="noopener">Download Full-Text PDF</a>
+        <a class="btn btn-secondary" href="https://zenodo.org/records/24865202" target="_blank" rel="noopener">View Official Zenodo Record</a>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
